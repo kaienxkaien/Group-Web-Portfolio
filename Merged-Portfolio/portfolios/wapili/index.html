@@ -1,0 +1,561 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>zack's space</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,500;1,6..96,400;1,6..96,500&family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&family=DM+Mono:wght@300;400&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- THEME SWITCH (CSS-only: checkbox + label) -->
+  <input type="checkbox" id="themeCheck" class="theme-check" aria-label="light theme" />
+
+  <!-- STARS BACKGROUND (drawn in CSS) -->
+  <div class="stars" aria-hidden="true"></div>
+
+  <!-- MAIN SITE -->
+  <div class="site">
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+      <span class="nav-logo">zack.</span>
+      <ul class="nav-links">
+        <li><a href="#home">home</a></li>
+        <li><a href="#about">about</a></li>
+        <li><a href="#skills">skills</a></li>
+        <li><a href="#journey">journey</a></li>
+        <li><a href="#projects">projects</a></li>
+        <li><a href="#links">links</a></li>
+        <li><a href="#faq">faq</a></li>
+        <li><a href="#contact">contact</a></li>
+      </ul>
+      <label class="theme-toggle" for="themeCheck" title="toggle theme">
+        <span class="icon-to-light">☼</span>
+        <span class="icon-to-dark">☾</span>
+      </label>
+      <a class="nav-toggle" href="#mobileMenu" aria-label="open menu">☰</a>
+    </nav>
+
+    <!-- MOBILE MENU -->
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="#home">home</a>
+      <a href="#about">about</a>
+      <a href="#skills">skills</a>
+      <a href="#journey">journey</a>
+      <a href="#projects">projects</a>
+      <a href="#links">links</a>
+      <a href="#faq">faq</a>
+      <a href="#contact">contact</a>
+      <a href="#close" class="mobile-close">close ✕</a>
+    </div>
+
+    <!-- HOME -->
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <p class="hero-greeting">hi, i'm</p>
+        <h1 class="hero-name">zack <span class="hero-aka">/ zackie</span></h1>
+        <p class="hero-tagline">iskolar ng bayan · team leader · qa tester · pisces ♓</p>
+        <p class="hero-desc">one call away — always.</p>
+        <div class="hero-btns">
+          <a href="#about" class="btn-primary">know me</a>
+          <a href="#projects" class="btn-ghost">my work</a>
+          <a href="https://github.com/puppq-bsit-isaacmnauelbwapili" target="_blank" class="btn-ghost btn-cv">
+            cv — coming soon ↗
+          </a>
+        </div>
+      </div>
+
+      <div class="hero-photo">
+        <img src="images/Formal-Picture.jpg" alt="zack" />
+      </div>
+
+      <div class="hero-scroll">scroll ↓</div>
+    </section>
+
+    <!-- STATS STRIP -->
+    <section class="stats-strip">
+      <div class="stat-item">
+        <span class="stat-count">4</span>
+        <span class="stat-item-label">projects built</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-count">2026</span>
+        <span class="stat-item-label">grad year (BSIT)</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-count">100%</span>
+        <span class="stat-item-label">iskolar ng bayan</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-count">2 yrs</span>
+        <span class="stat-item-label">years in IT field</span>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section" id="about">
+      <div class="section-inner">
+        <p class="section-label">01 · about</p>
+        <h2 class="section-title">who's zack?</h2>
+        <div class="about-grid">
+          <div class="about-text">
+            <p>
+              known as <em>zack</em> — or <em>zackie</em> to those who know he's always a call away.
+              a <strong>BSIT scholar</strong> at <strong>PUP Parañaque</strong> who keeps things moving
+              without making a fuss about it.
+            </p>
+            <p>
+              he's a natural <strong>class officer</strong> and <strong>vice president</strong> — someone
+              who reads the room before the room even knows it needs to be read.
+              the kind of person who goes with the flow but somehow always ends up steering the ship.
+            </p>
+            <p>
+              <em>a pisces.</em> a listener. a fixer. and yes — always one call away.
+            </p>
+          </div>
+          <div class="about-card">
+            <div class="about-stat"><span class="stat-num">BSIT</span><span class="stat-label">program</span></div>
+            <div class="about-divider"></div>
+            <div class="about-stat"><span class="stat-num">PUP-PQ</span><span class="stat-label">school</span></div>
+            <div class="about-divider"></div>
+            <div class="about-stat"><span class="stat-num">♓</span><span class="stat-label">pisces</span></div>
+            <div class="about-divider"></div>
+            <div class="about-stat"><span class="stat-num">2 yrs</span><span class="stat-label">IT field</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section class="section section-alt" id="skills">
+      <div class="section-inner">
+        <p class="section-label">02 · skills</p>
+        <h2 class="section-title">what i bring</h2>
+        <div class="skills-grid">
+          <div class="skill-group">
+            <p class="skill-group-label">soft skills</p>
+            <div class="skill-bars">
+              <div class="skill-bar" style="--fill: 92%">
+                <div class="skill-bar-head"><span>Leading</span><span class="skill-pct">92%</span></div>
+                <div class="skill-bar-track"><div class="skill-bar-fill"></div></div>
+              </div>
+              <div class="skill-bar" style="--fill: 88%">
+                <div class="skill-bar-head"><span>Analyzing</span><span class="skill-pct">88%</span></div>
+                <div class="skill-bar-track"><div class="skill-bar-fill"></div></div>
+              </div>
+              <div class="skill-bar" style="--fill: 85%">
+                <div class="skill-bar-head"><span>Communication</span><span class="skill-pct">85%</span></div>
+                <div class="skill-bar-track"><div class="skill-bar-fill"></div></div>
+              </div>
+              <div class="skill-bar" style="--fill: 90%">
+                <div class="skill-bar-head"><span>Technical Problem Solving</span><span class="skill-pct">90%</span></div>
+                <div class="skill-bar-track"><div class="skill-bar-fill"></div></div>
+              </div>
+              <div class="skill-bar" style="--fill: 80%">
+                <div class="skill-bar-head"><span>Gathering Information</span><span class="skill-pct">80%</span></div>
+                <div class="skill-bar-track"><div class="skill-bar-fill"></div></div>
+              </div>
+            </div>
+          </div>
+          <div class="skill-group">
+            <p class="skill-group-label">tools & tech</p>
+            <div class="skill-tags">
+              <span class="tag tag-accent">VS Code</span>
+              <span class="tag tag-accent">Eclipse</span>
+              <span class="tag tag-accent">Cisco Packet Tracer</span>
+              <span class="tag tag-accent">GitHub</span>
+              <span class="tag tag-accent">SQL Workbench</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- JOURNEY -->
+    <section class="section section-alt" id="journey">
+      <div class="section-inner">
+        <p class="section-label">03 · journey</p>
+        <h2 class="section-title">how i got here</h2>
+        <div class="timeline">
+
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-body">
+              <p class="timeline-year">2023</p>
+              <h3 class="timeline-title">started BSIT at PUP Parañaque</h3>
+              <p class="timeline-desc">began the BSIT program as an iskolar ng bayan — first taste of programming, networking, and team-based coursework.</p>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-body">
+              <p class="timeline-year">2024</p>
+              <h3 class="timeline-title">stepped up as class officer & vice president</h3>
+              <p class="timeline-desc">took on leadership roles in the class org — handling responsibilities, representing the section, and keeping everyone on the same page.</p>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-body">
+              <p class="timeline-year">2025</p>
+              <h3 class="timeline-title">built first major projects</h3>
+              <p class="timeline-desc">PUPET Task Manager, Attendance Checker System, and Prefix-to-Infix Conversion — applying data structures, automation, and authentication in real coursework.</p>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-body">
+              <p class="timeline-year">2026</p>
+              <h3 class="timeline-title">networking deep-dive & this portfolio</h3>
+              <p class="timeline-desc">working through multi-VLAN configurations, ACL troubleshooting, and inter-VLAN routing in Cisco Packet Tracer — and building this space to bring it all together.</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section class="section" id="projects">
+      <div class="section-inner">
+        <p class="section-label">04 · projects</p>
+        <h2 class="section-title">things i've built</h2>
+
+        <!-- CSS-only filter: the radios drive which cards show -->
+        <div class="projects-filter">
+        <input type="radio" name="projectFilter" id="f-all" class="filter-radio" checked />
+        <input type="radio" name="projectFilter" id="f-student" class="filter-radio" />
+        <input type="radio" name="projectFilter" id="f-prod" class="filter-radio" />
+        <input type="radio" name="projectFilter" id="f-auto" class="filter-radio" />
+        <input type="radio" name="projectFilter" id="f-auth" class="filter-radio" />
+        <input type="radio" name="projectFilter" id="f-algo" class="filter-radio" />
+        <input type="radio" name="projectFilter" id="f-ds" class="filter-radio" />
+        <input type="radio" name="projectFilter" id="f-sim" class="filter-radio" />
+        <input type="radio" name="projectFilter" id="f-py" class="filter-radio" />
+
+        <div class="filter-bar">
+          <label class="filter-btn" for="f-all">all</label>
+          <label class="filter-btn" for="f-student">student tool</label>
+          <label class="filter-btn" for="f-prod">productivity</label>
+          <label class="filter-btn" for="f-auto">automation</label>
+          <label class="filter-btn" for="f-auth">authentication</label>
+          <label class="filter-btn" for="f-algo">algorithms</label>
+          <label class="filter-btn" for="f-ds">data structures</label>
+          <label class="filter-btn" for="f-sim">simulation</label>
+          <label class="filter-btn" for="f-py">python</label>
+        </div>
+
+        <div class="projects-grid">
+          <div class="project-card" data-tags="student tool, productivity">
+            <div class="project-img">
+              <img src="images/PUPET TASK MANAGER.png" alt="PUPET Task Manager" />
+            </div>
+            <div class="project-body">
+              <p class="project-num">01</p>
+              <h3 class="project-title">PUPET Task Manager</h3>
+              <p class="project-desc">
+                A task management system designed to help students organize tasks,
+                monitor deadlines, and manage workloads efficiently. Improves
+                productivity through structured task tracking and a user-friendly interface.
+              </p>
+              <div class="project-tags">
+                <span class="ptag">student tool</span>
+                <span class="ptag">productivity</span>
+              </div>
+              <a class="project-more" href="#modal-pupet">view details ↗</a>
+            </div>
+          </div>
+
+          <div class="project-card" data-tags="automation, authentication">
+            <div class="project-img">
+              <img src="images/PROJECT.png" alt="Attendance Checker System" />
+            </div>
+            <div class="project-body">
+              <p class="project-num">02</p>
+              <h3 class="project-title">Attendance Checker System</h3>
+              <p class="project-desc">
+                A digital attendance monitoring system that records student time-in and
+                time-out automatically. Includes authentication features and accurate
+                attendance tracking for better monitoring and record keeping.
+              </p>
+              <div class="project-tags">
+                <span class="ptag">automation</span>
+                <span class="ptag">authentication</span>
+              </div>
+              <a class="project-more" href="#modal-attendance">view details ↗</a>
+            </div>
+          </div>
+
+          <div class="project-card" data-tags="algorithms, data structures">
+            <div class="project-img">
+              <img src="images/PREFIX-TO-INFIX-CONVERSION-PROJECT.png" alt="Prefix to Infix Conversion" />
+            </div>
+            <div class="project-body">
+              <p class="project-num">03</p>
+              <h3 class="project-title">Prefix to Infix Conversion</h3>
+              <p class="project-desc">
+                A program that converts prefix expressions into infix expressions using
+                stack data structures. Demonstrates knowledge in algorithms, expression
+                parsing, and data structure implementation.
+              </p>
+              <div class="project-tags">
+                <span class="ptag">algorithms</span>
+                <span class="ptag">data structures</span>
+              </div>
+              <a class="project-more" href="#modal-prefix">view details ↗</a>
+            </div>
+          </div>
+
+          <div class="project-card" data-tags="simulation, python">
+            <div class="project-img">
+              <img src="images/JEEPNEY-SIMULATOR.png" alt="PUJ Fuel Consumption Simulator" />
+            </div>
+            <div class="project-body">
+              <p class="project-num">04</p>
+              <h3 class="project-title">PUJ Fuel Consumption Simulator</h3>
+              <p class="project-desc">
+                A physics-based simulation of fuel consumption across driving behaviors
+                (Aggressive, Moderate, Eco) for Public Utility Jeepneys in Parañaque City.
+                Models an Isuzu 4JB1 diesel engine across four real routes with a
+                Streamlit-connected web frontend.
+              </p>
+              <div class="project-tags">
+                <span class="ptag">simulation</span>
+                <span class="ptag">python</span>
+              </div>
+              <a class="project-more" href="#modal-jeepney">view details ↗</a>
+            </div>
+          </div>
+
+        </div>
+        </div><!-- end .projects-filter -->
+      </div>
+    </section>
+
+    <!-- PROJECT MODALS -->
+    <div class="project-modal" id="modal-pupet">
+      <a class="project-modal-backdrop" href="#close" aria-label="close"></a>
+      <div class="project-modal-content">
+        <a class="project-modal-close" href="#close" aria-label="close">✕</a>
+        <div class="project-modal-img">
+          <img src="images/PUPET TASK MANAGER.png" alt="PUPET Task Manager" />
+        </div>
+        <p class="project-num">01</p>
+        <h3 class="project-title">PUPET Task Manager</h3>
+        <p class="project-desc">A task management system designed to help students organize tasks, monitor deadlines, and manage workloads efficiently. Improves productivity through structured task tracking and a user-friendly interface.</p>
+        <div class="project-tags"><span class="ptag">student tool</span><span class="ptag">productivity</span></div>
+        <div class="modal-extra"><strong>role:</strong> team leader, QA tester<br><strong>focus:</strong> task tracking, deadline reminders, workload views<br><strong>stack:</strong> built as part of group coursework</div>
+      </div>
+    </div>
+    <div class="project-modal" id="modal-attendance">
+      <a class="project-modal-backdrop" href="#close" aria-label="close"></a>
+      <div class="project-modal-content">
+        <a class="project-modal-close" href="#close" aria-label="close">✕</a>
+        <div class="project-modal-img">
+          <img src="images/PROJECT.png" alt="Attendance Checker System" />
+        </div>
+        <p class="project-num">02</p>
+        <h3 class="project-title">Attendance Checker System</h3>
+        <p class="project-desc">A digital attendance monitoring system that records student time-in and time-out automatically. Includes authentication features and accurate attendance tracking for better monitoring and record keeping.</p>
+        <div class="project-tags"><span class="ptag">automation</span><span class="ptag">authentication</span></div>
+        <div class="modal-extra"><strong>role:</strong> QA tester<br><strong>focus:</strong> automated time-in/time-out logging, login authentication<br><strong>stack:</strong> built as part of group coursework</div>
+      </div>
+    </div>
+    <div class="project-modal" id="modal-prefix">
+      <a class="project-modal-backdrop" href="#close" aria-label="close"></a>
+      <div class="project-modal-content">
+        <a class="project-modal-close" href="#close" aria-label="close">✕</a>
+        <div class="project-modal-img">
+          <img src="images/PREFIX-TO-INFIX-CONVERSION-PROJECT.png" alt="Prefix to Infix Conversion" />
+        </div>
+        <p class="project-num">03</p>
+        <h3 class="project-title">Prefix to Infix Conversion</h3>
+        <p class="project-desc">A program that converts prefix expressions into infix expressions using stack data structures. Demonstrates knowledge in algorithms, expression parsing, and data structure implementation.</p>
+        <div class="project-tags"><span class="ptag">algorithms</span><span class="ptag">data structures</span></div>
+        <div class="modal-extra"><strong>focus:</strong> expression parsing, stack-based evaluation<br><strong>concepts:</strong> algorithms, data structures</div>
+      </div>
+    </div>
+    <div class="project-modal" id="modal-jeepney">
+      <a class="project-modal-backdrop" href="#close" aria-label="close"></a>
+      <div class="project-modal-content">
+        <a class="project-modal-close" href="#close" aria-label="close">✕</a>
+        <div class="project-modal-img">
+          <img src="images/JEEPNEY-SIMULATOR.png" alt="PUJ Fuel Consumption Simulator" />
+        </div>
+        <p class="project-num">04</p>
+        <h3 class="project-title">PUJ Fuel Consumption Simulator</h3>
+        <p class="project-desc">A physics-based simulation of fuel consumption across driving behaviors (Aggressive, Moderate, Eco) for Public Utility Jeepneys in Parañaque City. Models an Isuzu 4JB1 diesel engine across four real routes with a Streamlit-connected web frontend.</p>
+        <div class="project-tags"><span class="ptag">simulation</span><span class="ptag">python</span></div>
+        <div class="modal-extra"><strong>role:</strong> team leader<br><strong>focus:</strong> fuel consumption modeling, driving behavior analysis, route simulation<br><strong>stack:</strong> Python, Streamlit, HTML/CSS/JS<br><strong>routes:</strong> 4 PUJ routes in Parañaque City<br><strong>engine model:</strong> Isuzu 4JB1 diesel</div>
+      </div>
+    </div>
+
+    <!-- LINKS -->
+    <section class="section section-alt" id="links">
+      <div class="section-inner">
+        <p class="section-label">05 · links</p>
+        <h2 class="section-title">find me at</h2>
+        <div class="links-grid">
+          <a class="link-card" href="https://www.instagram.com/isaacccc_manuel/" target="_blank">
+            <span class="link-icon">◈</span>
+            <span class="link-name">instagram</span>
+            <span class="link-arrow">↗</span>
+          </a>
+          <a class="link-card" href="https://www.facebook.com/isaac.wapili.1" target="_blank">
+            <span class="link-icon">◈</span>
+            <span class="link-name">facebook</span>
+            <span class="link-arrow">↗</span>
+          </a>
+          <a class="link-card" href="https://discord.com/users/isaacwardens" target="_blank">
+            <span class="link-icon">◈</span>
+            <span class="link-name">discord</span>
+            <span class="link-arrow">↗</span>
+          </a>
+          <a class="link-card" href="https://x.com/isaac_wapili" target="_blank">
+            <span class="link-icon">◈</span>
+            <span class="link-name">twitter / x</span>
+            <span class="link-arrow">↗</span>
+          </a>
+          <a class="link-card" href="https://open.spotify.com/user/3172m5zrn25c3mj4uinyiqhocsry" target="_blank">
+            <span class="link-icon">◈</span>
+            <span class="link-name">spotify</span>
+            <span class="link-arrow">↗</span>
+          </a>
+          <a class="link-card" href="https://www.youtube.com/@IsaacWapili" target="_blank">
+            <span class="link-icon">◈</span>
+            <span class="link-name">youtube</span>
+            <span class="link-arrow">↗</span>
+          </a>
+          <a class="link-card" href="https://www.roblox.com/users/1888546422/profile" target="_blank">
+            <span class="link-icon">◈</span>
+            <span class="link-name">roblox</span>
+            <span class="link-arrow">↗</span>
+          </a>
+          <a class="link-card" href="https://github.com/puppq-bsit-isaacmnauelbwapili" target="_blank">
+            <span class="link-icon">◈</span>
+            <span class="link-name">github</span>
+            <span class="link-arrow">↗</span>
+          </a>
+        </div>
+        <p class="links-note">* clicking opens a new tab</p>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section" id="faq">
+      <div class="section-inner">
+        <p class="section-label">06 · faq</p>
+        <h2 class="section-title">frequently asked questions</h2>
+        <div class="faq-list">
+
+          <details class="faq-item" name="faq">
+            <summary class="faq-q">
+              why do they call you zack?
+              <span class="faq-arrow">↓</span>
+            </summary>
+            <div class="faq-a">
+              <p>because i'm always one call away — simple as that. zackie works too if we're close. 😄</p>
+            </div>
+          </details>
+
+          <details class="faq-item" name="faq">
+            <summary class="faq-q">
+              what do you do?
+              <span class="faq-arrow">↓</span>
+            </summary>
+            <div class="faq-a">
+              <p>full-time student at PUP Parañaque taking BSIT, iskolar ng bayan. also a class officer and vice president in our section.</p>
+            </div>
+          </details>
+
+          <details class="faq-item" name="faq">
+            <summary class="faq-q">
+              what's your working style?
+              <span class="faq-arrow">↓</span>
+            </summary>
+            <div class="faq-a">
+              <p>go with the flow — but always alert. i read the atmosphere first, then act. that's how things get done smoothly.</p>
+            </div>
+          </details>
+
+          <details class="faq-item" name="faq">
+            <summary class="faq-q">
+              are you open for collaboration?
+              <span class="faq-arrow">↓</span>
+            </summary>
+            <div class="faq-a">
+              <p>I'm currently still looking for opportunities, I'm still learning. But just drop me an email and we'll talk.</p>
+            </div>
+          </details>
+
+          <details class="faq-item" name="faq">
+            <summary class="faq-q">
+              pisces energy?
+              <span class="faq-arrow">↓</span>
+            </summary>
+            <div class="faq-a">
+              <p>empathetic, intuitive, goes with the flow — but don't mistake chill for pushover. ♓</p>
+            </div>
+          </details>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section section-alt" id="contact">
+      <div class="section-inner contact-inner">
+        <p class="section-label">07 · contact</p>
+        <h2 class="section-title">reach out</h2>
+        <p class="contact-sub">
+          the easiest way to reach me is through email.<br>
+          i don't bite — promise.
+        </p>
+        <a class="contact-email" href="mailto:wapiliisaac9@gmail.com">
+          wapiliisaac9@gmail.com
+          <span class="copy-hint">click to send an email ↗</span>
+        </a>
+        <p class="contact-note">or find me through any of the social links above.</p>
+      </div>
+    </section>
+    <footer class="footer" id="siteFooter">
+      <p class="footer-copy">
+        &copy; 2026 Isaac Manuel B. Wapili &nbsp;·&nbsp; All Rights Reserved
+      </p>
+      <p class="footer-sub">
+        BSInformation Technology &nbsp;·&nbsp; Polytechnic University of the Philippines — Parañaque
+      </p>
+      <p class="footer-visits">
+        <img src="https://visitor-badge.laobi.icu/badge?page_id=puppq-bsit-isaacmnauelbwapili.zacks-space" alt="visitor count" />
+      </p>
+    </footer>
+
+    <!-- BACK TO TOP -->
+    <a class="back-to-top" href="#home" aria-label="back to top">↑</a>
+
+    <!-- NOW WIDGET -->
+    <div class="now-widget">
+      <span class="now-dot"></span>
+      <span class="now-text">currently building: PUJ Fuel Consumption Simulator</span>
+    </div>
+
+    <!-- MUSIC PLAYER (native HTML audio controls) -->
+    <div class="music-player">
+      <span class="music-label">♪ play music</span>
+      <audio controls loop preload="none" src="mondamusic-lofi-chill-chill-542565.mp3" aria-label="background music"></audio>
+    </div>
+
+    <!-- CORNER PHOTO -->
+    <div class="corner-photo">
+      <img src="images/Formal-Picture.jpg" alt="zack" />
+    </div>
+
+  </div><!-- end .site -->
+</body>
+</html>

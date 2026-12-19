@@ -1,0 +1,176 @@
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  margin: 0;
+  color: #1b2a49;
+  line-height: 1.7;
+  background-color: #f4f7fc;
+}
+
+/* Navigation bar */
+nav {
+  background-color: #14254a;
+  padding: 15px 8%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+nav .logo {
+  color: #ffffff;
+  font-size: 1.3em;
+  font-weight: bold;
+}
+
+nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  gap: 25px;
+}
+
+nav a {
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+nav a:hover {
+  color: #1fb5c9;
+}
+
+/* Hero section */
+header {
+  background: linear-gradient(135deg, #14254a, #1f4a7a);
+  color: #ffffff;
+  padding: 80px 8%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 60px;
+  flex-wrap: wrap;
+}
+
+header img {
+  width: 260px;
+  height: 260px;
+  border-radius: 50%;
+  border: 6px solid #1fb5c9;
+  object-fit: cover;
+}
+
+.hero-text {
+  max-width: 560px;
+}
+
+.hero-text h1 {
+  font-size: 3.2em;
+  margin: 0 0 10px;
+}
+
+.hero-text p {
+  font-size: 1.15em;
+  margin: 0;
+}
+
+/* Sections */
+section {
+  padding: 60px 8%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+section h2 {
+  font-size: 2em;
+  margin-top: 0;
+  color: #14254a;
+  border-bottom: 4px solid #1fb5c9;
+  display: inline-block;
+  padding-bottom: 5px;
+}
+
+.alt {
+  background-color: #ffffff;
+  max-width: 100%;
+}
+
+.alt .inner {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Hobbies as cards */
+.hobbies {
+  list-style: none;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+}
+
+.hobbies li {
+  background-color: #14254a;
+  color: #ffffff;
+  padding: 25px;
+  border-radius: 10px;
+  text-align: center;
+  font-size: 1.1em;
+  font-weight: bold;
+}
+
+/* Education */
+.education {
+  padding-left: 20px;
+}
+
+.education li {
+  margin-bottom: 12px;
+}
+
+a.link {
+  color: #1fb5c9;
+  font-weight: bold;
+}
+
+/* Footer */
+footer {
+  background-color: #14254a;
+  color: #ffffff;
+  text-align: center;
+  padding: 25px;
+}
+
+footer p {
+  margin: 0;
+}
+
+/* Responsive design */
+@media (max-width: 700px) {
+  nav {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .hero-text h1 {
+    font-size: 2.3em;
+  }
+}
+
+/* ---- Themed scrollbar ---- */
+html{ scrollbar-width: thin; scrollbar-color: #14254a #e6ecf7; }
+::-webkit-scrollbar{ width: 12px; height: 12px; }
+::-webkit-scrollbar-track{ background: #e6ecf7; }
+::-webkit-scrollbar-thumb{ background: #14254a; border-radius: 9999px; border: 3px solid #e6ecf7; background-clip: padding-box; }
+::-webkit-scrollbar-thumb:hover{ background: #1fb5c9; background-clip: padding-box; }

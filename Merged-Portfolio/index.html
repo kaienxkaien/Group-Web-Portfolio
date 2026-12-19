@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Our Web Portfolio</title>
+  <meta name="description" content="Web portfolios of BSIT Group Seven. Each member's portfolio lives in its own folder.">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair:wght@600;700&amp;family=Alata&amp;family=Spline+Sans+Mono:wght@500&amp;family=Fredoka:wght@500;600;700&amp;family=Chakra+Petch:wght@500;600;700&amp;family=Space+Grotesk:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <link rel="stylesheet" href="hub/tailwind.css">
+  <link rel="stylesheet" href="hub/hub.css">
+</head>
+<body data-mode="center" class="min-h-screen bg-gray-950 text-gray-100 antialiased">
+
+  <!-- Deep Space Starfield & Nebula Backdrop -->
+  <div id="ambient-backdrop" aria-hidden="true">
+    <canvas id="starfield-canvas"></canvas>
+    <div class="space-orbit space-orbit-1"></div>
+    <div class="space-orbit space-orbit-2"></div>
+    <div class="ambient-orb ambient-orb-1"></div>
+    <div class="ambient-orb ambient-orb-2"></div>
+  </div>
+  <div id="warp-transition" aria-hidden="true"></div>
+
+  <div id="app-shell">
+    <!-- MEMBER DIRECTORY (starts centered, docks into a left side panel) -->
+    <aside id="member-panel" aria-label="Member portfolios">
+      <!-- Centered Landing Heading (Visible in Center Mode) -->
+      <div id="landing-heading" class="text-center flex flex-col items-center gap-md max-w-4xl">
+        <h1 class="space-title font-display text-display-lg-mobile md:text-display-lg text-white text-balance">
+          Welcome to our Web Portfolio
+        </h1>
+      </div>
+
+      <!-- Side Panel Controls (Visible in Split Mode) -->
+      <div id="panel-controls" hidden class="space-ui flex flex-col gap-xs">
+        <div class="flex items-center justify-between gap-xs">
+          <button type="button" onclick="closePortfolio()" class="panel-back-btn space-hud inline-flex items-center gap-xs px-xs py-xs rounded-lg font-label text-label-sm focus-visible:outline focus-visible:outline-2 focus-visible:outline-indigo-400">
+            <span class="material-symbols-outlined text-label-lg" aria-hidden="true">arrow_back</span>
+            <span>Back to Main</span>
+          </button>
+          <span class="space-hud font-label text-label-sm uppercase panel-muted px-xs">Members</span>
+        </div>
+      </div>
+
+      <!-- 7 Members: Picture + Name only -->
+      <nav id="member-list" class="space-ui" aria-label="Select a member portfolio">
+        <button type="button" data-slug="niegas" onclick="openPortfolio('niegas')" class="member-btn text-left rounded-xl border px-md py-md flex items-center justify-between gap-md focus-visible:outline focus-visible:outline-2 focus-visible:outline-indigo-400">
+          <span class="flex items-center gap-md min-w-0">
+            <img src="hub/avatars/niegas.jpg" alt="James Justhin Niegas" class="w-11 h-11 rounded-full object-cover ring-1 ring-white/20 shrink-0">
+            <span class="font-title text-title-md">Niegas</span>
+          </span>
+          <span class="material-symbols-outlined text-title-md member-arrow shrink-0" aria-hidden="true">arrow_outward</span>
+        </button>
+
+        <button type="button" data-slug="olivar" onclick="openPortfolio('olivar')" class="member-btn text-left rounded-xl border px-md py-md flex items-center justify-between gap-md focus-visible:outline focus-visible:outline-2 focus-visible:outline-indigo-400">
+          <span class="flex items-center gap-md min-w-0">
+            <img src="hub/avatars/olivar.jpg" alt="Christopher Denmark Olivar" class="w-11 h-11 rounded-full object-cover ring-1 ring-white/20 shrink-0">
+            <span class="font-title text-title-md">Olivar</span>
+          </span>
+          <span class="material-symbols-outlined text-title-md member-arrow shrink-0" aria-hidden="true">arrow_outward</span>
+        </button>
+
+        <button type="button" data-slug="reyes" onclick="openPortfolio('reyes')" class="member-btn text-left rounded-xl border px-md py-md flex items-center justify-between gap-md focus-visible:outline focus-visible:outline-2 focus-visible:outline-indigo-400">
+          <span class="flex items-center gap-md min-w-0">
+            <img src="hub/avatars/reyes.jpg" alt="Jhaycee Reyes" class="w-11 h-11 rounded-full object-cover ring-1 ring-white/20 shrink-0">
+            <span class="font-title text-title-md">Reyes</span>
+          </span>
+          <span class="material-symbols-outlined text-title-md member-arrow shrink-0" aria-hidden="true">arrow_outward</span>
+        </button>
+
+        <button type="button" data-slug="tabiano" onclick="openPortfolio('tabiano')" class="member-btn text-left rounded-xl border px-md py-md flex items-center justify-between gap-md focus-visible:outline focus-visible:outline-2 focus-visible:outline-indigo-400">
+          <span class="flex items-center gap-md min-w-0">
+            <img src="hub/avatars/tabiano.jpg" alt="Ronnie Jr. Tabiano" class="w-11 h-11 rounded-full object-cover ring-1 ring-white/20 shrink-0">
+            <span class="font-title text-title-md">Tabiano</span>
+          </span>
+          <span class="material-symbols-outlined text-title-md member-arrow shrink-0" aria-hidden="true">arrow_outward</span>
+        </button>
+
+        <button type="button" data-slug="vidal" onclick="openPortfolio('vidal')" class="member-btn text-left rounded-xl border px-md py-md flex items-center justify-between gap-md focus-visible:outline focus-visible:outline-2 focus-visible:outline-indigo-400">
+          <span class="flex items-center gap-md min-w-0">
+            <img src="hub/avatars/vidal.jpg" alt="Adrian Myles Vidal" class="w-11 h-11 rounded-full object-cover ring-1 ring-white/20 shrink-0">
+            <span class="font-title text-title-md">Vidal</span>
+          </span>
+          <span class="material-symbols-outlined text-title-md member-arrow shrink-0" aria-hidden="true">arrow_outward</span>
+        </button>
+
+        <button type="button" data-slug="wapili" onclick="openPortfolio('wapili')" class="member-btn text-left rounded-xl border px-md py-md flex items-center justify-between gap-md focus-visible:outline focus-visible:outline-2 focus-visible:outline-indigo-400">
+          <span class="flex items-center gap-md min-w-0">
+            <img src="hub/avatars/wapili.jpg" alt="Isaac Manuel Wapili" class="w-11 h-11 rounded-full object-cover ring-1 ring-white/20 shrink-0">
+            <span class="font-title text-title-md">Wapili</span>
+          </span>
+          <span class="material-symbols-outlined text-title-md member-arrow shrink-0" aria-hidden="true">arrow_outward</span>
+        </button>
+
+        <button type="button" data-slug="cagas" onclick="openPortfolio('cagas')" class="member-btn text-left rounded-xl border px-md py-md flex items-center justify-between gap-md focus-visible:outline focus-visible:outline-2 focus-visible:outline-indigo-400">
+          <span class="flex items-center gap-md min-w-0">
+            <img src="hub/avatars/cagas.jpg" alt="Joshua James Cagas" class="w-11 h-11 rounded-full object-cover ring-1 ring-white/20 shrink-0">
+            <span class="font-title text-title-md">Cagas</span>
+          </span>
+          <span class="material-symbols-outlined text-title-md member-arrow shrink-0" aria-hidden="true">arrow_outward</span>
+        </button>
+      </nav>
+    </aside>
+
+    <button type="button" id="show-panel-btn" hidden onclick="toggleSidePanel()" title="Hide side panel" aria-label="Toggle side panel" aria-expanded="true" class="space-hud inline-flex items-center gap-xs border focus-visible:outline focus-visible:outline-2 focus-visible:outline-indigo-400">
+      <span class="gaming-tab-bar" aria-hidden="true"></span>
+      <span id="panel-tab-icon" class="material-symbols-outlined text-title-md" aria-hidden="true">chevron_left</span>
+    </button>
+
+    <!-- PORTFOLIO PANEL: each member's portfolio is loaded from its own folder under portfolios/ -->
+    <main id="portfolio-panel" hidden class="flex-1 min-w-0 min-h-screen bg-gray-950 opacity-0">
+      <!-- Block Transition Loading State -->
+      <div id="block-loader" hidden aria-live="polite" role="status">
+        <div class="loader-grid" aria-hidden="true">
+          <span class="loader-block"></span>
+          <span class="loader-block"></span>
+          <span class="loader-block"></span>
+          <span class="loader-block"></span>
+          <span class="loader-block"></span>
+          <span class="loader-block"></span>
+          <span class="loader-block"></span>
+          <span class="loader-block"></span>
+          <span class="loader-block"></span>
+        </div>
+        <div class="flex flex-col items-center gap-xs text-center">
+          <span id="block-loader-name" class="space-heading text-title-lg text-white" data-design-text-token="title-lg">Loading Portfolio</span>
+          <span class="space-hud font-label text-label-sm uppercase text-gray-400" data-design-text-token="label-sm">Assembling blocks...</span>
+        </div>
+        <div class="loader-bar-track" aria-hidden="true">
+          <div class="loader-bar-fill"></div>
+        </div>
+      </div>
+
+      <div id="shadow-host" class="w-full min-h-screen">
+        <iframe id="portfolio-frame" title="Member portfolio" src="about:blank" allow="autoplay; fullscreen" referrerpolicy="no-referrer"></iframe>
+      </div>
+    </main>
+  </div>
+
+  <script src="hub/hub.js"></script>
+</body>
+</html>

@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Web Portfolio</title>
+  <meta name="description" content="Portfolio of Jhaycee Reyes (kxienn), a student developer and designer from Parañaque City, Philippines.">
+  <link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400;600&amp;family=Press+Start+2P&amp;family=Space+Mono:wght@400;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container">
+      <a class="brand" href="#home"><span>kxienn</span><span class="brand-cursor" aria-hidden="true"></span></a>
+      <nav aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="#home">Home</a></li><li><a class="nav-link" href="#about">About</a></li><li><a class="nav-link" href="#skills">Skills</a></li><li><a class="nav-link" href="#projects">Projects</a></li><li><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="container">
+
+    <!-- HOME -->
+    <section id="home" class="hero">
+      <div class="hero-text">
+        <span class="badge"><span class="badge-dot" aria-hidden="true"></span>This is my Web Portfolio</span>
+        <h1 class="hero-title">Hi, I'm <span>Jhaycee Reyes</span></h1>
+        <p class="hero-role">Creative Developer &amp; Designer</p>
+        <p class="hero-desc">I'm passionate about building websites and applications that not only work well but also provide a great experience for the people using them. I enjoy turning ideas into projects that are simple, useful, and visually appealing.</p>
+        <div class="hero-actions">
+          <a class="btn btn--primary" href="Jhaycee_Reyes-CV.pdf" download><span class="icon icon--lg" aria-hidden="true">download</span>Download CV</a>
+          <a class="btn btn--secondary" href="https://github.com/kaienxkaien" target="_blank" rel="noopener noreferrer"><span class="icon icon--lg" aria-hidden="true">code</span>GitHub</a>
+        </div>
+      </div>
+      <!-- Your picture: Jhaycee.jpg -->
+      <div class="portrait-wrap">
+        <img class="portrait" src="Jhaycee.jpg" alt="Portrait of Jhaycee Reyes">
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section">
+      <h2 class="section-title">About Me</h2>
+      <div class="about-grid">
+        <div class="about-text">
+          <p>Hi, I'm Jhaycee Reyes from Parañaque City, Philippines. I'm a student developer who enjoys creating software, designing user interfaces, and learning new technologies. I like solving problems through coding and building projects that can make everyday tasks easier.</p>
+          <p>My interest in technology started when I became curious about how websites, applications, and computer systems work. As I learned more about programming and design, I discovered how much I enjoy creating digital solutions and continuously improving my skills.</p>
+        </div>
+        <div class="stats">
+          <div class="stat panel"><span class="stat-value">1+</span><span class="stat-label">Years of Experience</span></div>
+          <div class="stat panel"><span class="stat-value">3+</span><span class="stat-label">Projects Built</span></div>
+          <div class="info-row panel"><span class="icon icon--lg" aria-hidden="true">location_on</span><span>Parañaque City, Philippines</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="section">
+      <div class="section-head">
+        <div>
+          <h2 class="section-title">My Skills</h2>
+          <p class="section-lead">The tools and technologies I use to build projects, design interfaces and bring ideas to life.</p>
+        </div>
+        <img class="sprite pixelated anim-patrol" src="sprite-a.png" alt="Animated pixel chibi companion">
+      </div>
+      <div class="skill-grid">
+        <article class="skill-card panel">
+          <div class="skill-card-head"><span class="icon icon--xl" aria-hidden="true">terminal</span><div><h3>Development</h3><p>Building applications</p></div></div>
+          <ul class="chip-list"><li class="chip">python</li><li class="chip">javascript</li><li class="chip">java</li><li class="chip">html</li><li class="chip">css</li></ul>
+        </article>
+        <article class="skill-card panel">
+          <div class="skill-card-head"><span class="icon icon--xl" aria-hidden="true">stylus_note</span><div><h3>Design</h3><p>Crafting beautiful interfaces</p></div></div>
+          <ul class="chip-list"><li class="chip">figma</li><li class="chip">ui/ux</li></ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="section">
+      <div>
+        <h2 class="section-title">Selected Works</h2>
+        <p class="section-lead">Each project helped me improve my skills in programming, problem-solving, and software development.</p>
+      </div>
+      <div class="project-grid">
+        <article class="project panel panel--hover">
+          <div class="project-thumb">
+            <img src="PUPet.png" alt="PUPet screenshot" loading="lazy">
+            <span class="stage">STAGE 01</span>
+          </div>
+          <div class="project-body">
+            <ul class="tag-list"><li class="tag">pygame</li><li class="tag">python</li><li class="tag">database</li></ul>
+            <h3 class="project-title">PUPet</h3>
+            <p class="project-desc">A Task Manager with Interactive pet that grows and evolves based on your productivity. Built with Python and Pygame.</p>
+          </div>
+        </article>
+        <article class="project panel panel--hover">
+          <div class="project-thumb">
+            <img src="Attendance_Checker.png" alt="Attendance Checker screenshot" loading="lazy">
+            <span class="stage">STAGE 02</span>
+          </div>
+          <div class="project-body">
+            <ul class="tag-list"><li class="tag">python</li><li class="tag">kivy</li><li class="tag">opencv</li></ul>
+            <h3 class="project-title">Attendance Checker</h3>
+            <p class="project-desc">Automated facial recognition system for classrooms and events. Efficient and seamless tracking solution.</p>
+          </div>
+        </article>
+        <article class="project panel panel--hover project--wide">
+          <div class="project-thumb">
+            <img src="JeepneySimulation.png" alt="Jeepney Fuel Simulation screenshot" loading="lazy">
+            <span class="stage">STAGE 03</span>
+          </div>
+          <div class="project-body">
+            <ul class="tag-list"><li class="tag">python</li><li class="tag">data</li><li class="tag">simulation</li></ul>
+            <h3 class="project-title">Jeepney Fuel Simulation</h3>
+            <p class="project-desc">A modeling tool for fuel consumption optimization in public transport based on load and route parameters.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section">
+      <div class="section-head">
+        <div>
+          <h2 class="section-title">Let's Create Together</h2>
+          <p class="section-lead">Whether it's a personal project, a school project, or a new idea, I'm always excited to learn, collaborate, and create something meaningful.</p>
+        </div>
+        <img class="sprite pixelated anim-hop" src="sprite-b.png" alt="Animated pixel chibi with glowing blue eyes">
+      </div>
+      <div class="contact-grid">
+        <a class="contact-item panel panel--hover" href="mailto:jhayceereyes0975@gmail.com"><span class="icon icon--lg" aria-hidden="true">mail</span><span>jhayceereyes0975@gmail.com</span></a>
+        <div class="contact-item panel"><span class="icon icon--lg" aria-hidden="true">location_on</span><span>Parañaque City, Philippines</span></div>
+      </div>
+      <div class="link-grid">
+        <a class="link-card panel panel--hover" href="https://github.com/kaienxkaien" target="_blank" rel="noopener noreferrer">
+          <span>GitHub</span><span class="icon icon--lg" aria-hidden="true">arrow_outward</span>
+        </a>
+        <a class="link-card panel panel--hover" href="https://www.facebook.com/jhaycee.reyes.73" target="_blank" rel="noopener noreferrer">
+          <span>Facebook</span><span class="icon icon--lg" aria-hidden="true">arrow_outward</span>
+        </a>
+        <a class="link-card panel panel--hover" href="https://www.youtube.com/@kaientakashima821" target="_blank" rel="noopener noreferrer">
+          <span>YouTube</span><span class="icon icon--lg" aria-hidden="true">arrow_outward</span>
+        </a>
+        <a class="link-card panel panel--hover" href="https://www.instagram.com/kxieen_/" target="_blank" rel="noopener noreferrer">
+          <span>Instagram</span><span class="icon icon--lg" aria-hidden="true">arrow_outward</span>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© 2026 kxienn • Jhaycee Reyes</p>
+      <a href="#home">Top ↑</a>
+    </div>
+  </footer>
+</body>
+</html>
