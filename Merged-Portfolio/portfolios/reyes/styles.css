@@ -264,7 +264,7 @@ main.container {
 .hero-desc { max-width: 65ch; font-size: 18px; line-height: 28px; color: var(--text-muted); }
 .hero-actions { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-md); }
 
-.portrait-wrap { display: flex; justify-content: center; }
+.portrait-wrap { display: flex; justify-content: center; order: -1; }
 .portrait {
   width: 256px;
   height: 256px;
