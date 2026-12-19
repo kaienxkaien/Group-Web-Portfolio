@@ -264,8 +264,7 @@ main.container {
 .hero-desc { max-width: 65ch; font-size: 18px; line-height: 28px; color: var(--text-muted); }
 .hero-actions { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-md); }
 
-.portrait-wrap { display: flex; justify-content: center; order: -1; }
-.portrait-wrap { order: 0; }
+.portrait-wrap { display: flex; justify-content: center; order: -1; } /* phone: picture above the name */
 .portrait {
   width: 256px;
   height: 256px;
@@ -423,6 +422,7 @@ a.contact-item:hover { border-color: var(--primary); }
 @media (min-width: 768px) {
   .section-title { font-size: 22px; line-height: 32px; }
   .hero { grid-template-columns: 7fr 5fr; }
+  .portrait-wrap { order: 0; } /* desktop: picture back on the right */
   .hero-title { font-size: 36px; line-height: 48px; }
   .portrait { width: 288px; height: 288px; }
   .about-grid { grid-template-columns: 7fr 5fr; }
