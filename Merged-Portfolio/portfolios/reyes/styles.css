@@ -265,6 +265,7 @@ main.container {
 .hero-actions { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-md); }
 
 .portrait-wrap { display: flex; justify-content: center; order: -1; }
+.portrait-wrap { order: 0; }
 .portrait {
   width: 256px;
   height: 256px;
